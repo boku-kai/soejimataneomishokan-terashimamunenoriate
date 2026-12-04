@@ -1,0 +1,57 @@
+{
+ "id": "w348",
+ "repo": "soejimataneomishokan-terashimamunenoriate",
+ "repository": "https://github.com/boku-kai/soejimataneomishokan-terashimamunenoriate",
+ "title": "副島種臣書簡 寺島宗則宛",
+ "writer": "副島種臣",
+ "script": "行書・草書",
+ "era": "明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/13026394",
+   "title": "副島種臣書簡　寺島宗則宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/13026394",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/13026394/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/13026394/images/001.jpg",
+     "thumb": "ndl/13026394/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/13026394/R0000001",
+     "width": 6260,
+     "height": 4695,
+     "rect": [
+      1740,
+      1050,
+      900,
+      2750
+     ]
+    },
+    {
+     "file": "ndl/13026394/images/003.jpg",
+     "thumb": "ndl/13026394/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/13026394/R0000003",
+     "width": 6260,
+     "height": 4695,
+     "rect": [
+      640,
+      900,
+      5000,
+      3350
+     ]
+    }
+   ]
+  }
+ ]
+}
